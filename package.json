@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "bun --hot ./index.html",
-    "build": "bun build ./index.html --outdir dist --minify",
+    "build": "bun build ./index.html --outdir dist --minify && cp og.jpg dist/",
     "test": "bun test",
     "deploy": "bun run build && bunx gh-pages -d dist"
   },
